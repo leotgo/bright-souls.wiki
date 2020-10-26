@@ -1,5 +1,3 @@
-# Dictionary
-
 Here you will find definitions for the terminology used throughout the source code.
 
 # Index
