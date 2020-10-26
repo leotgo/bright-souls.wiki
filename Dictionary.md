@@ -23,8 +23,12 @@ has Attributes and gameplay related behavior.
 
 ### Examples
 
-* Characters;
+* Enemies;
 * An interactable door;
+* The source of a sound;
+* A fire node in the ground.
+
+---
 
 ## Attribute
 
@@ -46,11 +50,39 @@ Attributes are valued characteristics of an actor which can be:
 | Faction   | CharacterFaction | Represents the character faction identifier.   |
 | Status    | CharacterStatus  | Represents the current status for a character. |
 
+---
+
 ## Attribute Container
 
 ### Definition
 
-### Examples
+An Attribute Container is a semantic abstraction used to categorize and aggregate 
+multiple attributes used by an actor. It contains at one or many attributes, and
+methods to retrieve certain attribute types.
+
+### Example 1
+>
+> ### Character Behavior Attributes
+>
+> Aggregates attributes related to the Gameplay
+> Behavior exposed by the character.
+>
+> * CharacterFaction
+> * CharacterStatus
+
+### Example 2
+>
+> ### Player Combat Attributes
+>
+> Aggregates attributes related to the combat state
+> of the player.
+>
+> * MaxHealth
+> * Stamina
+> * MaxStamina
+> * Poise
+
+---
 
 ## Character
 
@@ -58,15 +90,21 @@ Attributes are valued characteristics of an actor which can be:
 
 ### Examples
 
+---
+
 ## Character Faction
 
 ### Definition
 
 ### Examples
 
+---
+
 ## Character Status
 
 ### Definition
+
+---
 
 ## Player
 
