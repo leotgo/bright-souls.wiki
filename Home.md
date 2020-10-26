@@ -8,5 +8,5 @@ Here you will find the documentation for the systems behind the project.
 
 ## Index
 
-* [Home](Home.md)
-* [Dictionary](Dictionary.md)
+* [Home](Home)
+* [Dictionary](Dictionary)
